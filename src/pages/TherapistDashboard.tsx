@@ -149,7 +149,7 @@ function TherapistDashboard() {
       value: weekSessions.toString(),
       icon: BarChart3,
       color: 'from-orange-500 to-red-500',
-      change: `$${monthlyRevenue.toLocaleString()} revenue`
+      change: `$${monthlyRevenue.toLocaleString()} monthly revenue`
     }
   ];
 
